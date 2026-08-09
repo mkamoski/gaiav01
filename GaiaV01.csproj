@@ -8,4 +8,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Include="GaiaV01.slnx" />
+  </ItemGroup>
+
 </Project>
